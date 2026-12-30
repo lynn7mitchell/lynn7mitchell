@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Lynn Mitchell</h1>
-- 🔭 I’m currently working on [FEED Social Media App](http://feed-social-media.herokuapp.com/)
+- 🔭 I’m currently working on FEED Social Media App
 
 - 🌱 I’m currently learning **Vue & Python**
 
@@ -10,7 +10,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/linkedin.com/in/lynn-mitchell-4b1734118/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="linkedin.com/in/lynn-mitchell-4b1734118/" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/lynn-mitchell-4b1734118/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="linkedin.com/in/lynn-mitchell-4b1734118/" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
